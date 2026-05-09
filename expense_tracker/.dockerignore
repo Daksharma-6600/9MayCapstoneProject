@@ -1,0 +1,24 @@
+# Environments
+.venv/
+env/
+exvenv/
+ENV/
+
+# Secrets and Config
+.env
+secrets.txt
+*.pyc
+
+# Testing and Logs
+.pytest_cache/
+__pycache__/
+*.log
+test_data.csv
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
